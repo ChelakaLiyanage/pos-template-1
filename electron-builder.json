@@ -1,0 +1,12 @@
+{
+  "appId": "com.example.pos-system",
+  "icon": "./pos-icon.png",
+  "productName": "POS System",
+  "directories": {
+    "output": "releases"
+  },
+  "files": ["dist-electron", "out", "package.json"],
+  "mac": { "target": "dmg" },
+  "win": { "target": ["portable", "msi"] },
+  "linux": { "target": "AppImage", "category": "Utility" }
+}
